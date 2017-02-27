@@ -3,7 +3,7 @@ Fetch provides two methods to enqueue/start a download. The `enqueue(request)` m
 
 Fetch downloads a single request at a time. When a request completes, the next request in the queue is processed. **Fetch does not support parallel downloads.** 
 
-Example: Single enqueue
+Example: Single Enqueue
 ```java
 long downloadId = mFetch.enqueue(request);
 ```
@@ -23,6 +23,6 @@ Fetch returns a list of unique IDs for each of the request in the requestList in
 ### Failed Enqueues
 If Fetch is unable to enqueue a request, an ID of -1 is returned. A failed enqueue could mean one of the following scenarios occured:
 
-*  Fetch already contains a similar request.
+*  Fetch already contains this request.
 *  The device is running out of available storage space.
 
