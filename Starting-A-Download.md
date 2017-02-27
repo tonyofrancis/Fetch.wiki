@@ -1,5 +1,5 @@
 ### Enqueuing a Request
-Starting a download is very easy with Fetch. Fetch provides two methods to enqueue/start a download. The `enqueue(request)` method allows you to enqueue a single request. The `enqueue(List<Request>)` method allows you to enqueue many requests at once.
+Fetch provides two methods to enqueue/start a download. The `enqueue(request)` method allows you to enqueue a single request. The `enqueue(List<Request>)` method allows you to enqueue many requests at once.
 
 Fetch downloads a single request at a time. When a requests completes, the next request in the queue is processed. **Fetch does not support parallel downloads.** 
 
