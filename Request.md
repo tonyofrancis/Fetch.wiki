@@ -21,7 +21,7 @@ private void creatingRequests() {
 ```
 
 ### Headers
-If need, you can add headers to a request.
+If needed, you can add headers to a request.
 ```java
 request.addHeader("token","s5asd48eSRT4N8GJJT");
 ```
@@ -38,7 +38,7 @@ You can specify the download priority of a request. Fetch supports two priority 
 request.setPriority(Fetch.PRIORITY_HIGH);
 ```
 
-### FilePath
+### File Path
 Get the download file path by calling the `getFilePath()` method on the request.
 ```java
 /*
