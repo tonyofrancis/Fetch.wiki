@@ -1,4 +1,3 @@
-# Introduction
 **Fetch** - A better in app Download Manager for Android.
 
 ## Overview
