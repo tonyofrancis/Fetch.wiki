@@ -1,5 +1,3 @@
-## Working with Requests
-
 ### Creating a Request
 In order to have Fetch download a request, you must first create a Request Object and pass it to an instance of Fetch. The Request Object has several convenience constructors that make it easy to create a request and specify the download path.
 
