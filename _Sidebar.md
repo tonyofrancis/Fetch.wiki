@@ -3,3 +3,4 @@
 * [Fetch Overview](https://github.com/tonyofrancis/Fetch/wiki/Fetch-Overview)
 * [Creating A Request](https://github.com/tonyofrancis/Fetch/wiki/Creating-a-Request)
 * [Starting A Download](https://github.com/tonyofrancis/Fetch/wiki/Starting-A-Download)
+* [Listening for Download Events](https://github.com/tonyofrancis/Fetch/wiki/Listening-for-Download-Events)
