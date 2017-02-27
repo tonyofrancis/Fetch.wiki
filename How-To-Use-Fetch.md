@@ -16,7 +16,7 @@ public class MainActivity extends AppCompatActivity {
     }
 }
 ```
-Asking Fetch to download a file is super easy:
+Ask Fetch to download a file:
 ```java
 private void downloadGameFile() {
         
