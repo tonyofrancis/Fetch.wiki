@@ -20,3 +20,11 @@ or
 mFetch.removeFetchListeners(); // removes all attached listeners
 ```
 
+### OnUpdate Parameters
+* id - The Unique ID that identifies the reporting request.
+* status - The current status of the request. See [Status Page](https://github.com/tonyofrancis/Fetch/wiki/Statuses).
+* progress - The current downloaded percentage.
+* downloadedBytes - The current downloaded bytes for the reporting request.
+* fileSize - The file size of the download. -1 may be returned for the file size if the server does not provide the content-length.
+* error - The error value of a request if the request status is set to Fetch.STATUS_ERROR. See [Handling Errors](https://github.com/tonyofrancis/Fetch/wiki/Handling-Errors).
+
