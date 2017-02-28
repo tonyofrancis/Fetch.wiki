@@ -1,5 +1,5 @@
 ### Adding the Dependency
-Add your preferred dependency information to the proper build.gradle file.
+Add the preferred dependency information to the proper build.gradle file.
 
 Marven
 ```xml
