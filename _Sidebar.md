@@ -5,3 +5,4 @@
 * [Starting A Download](https://github.com/tonyofrancis/Fetch/wiki/Starting-A-Download)
 * [Listening for Download Events](https://github.com/tonyofrancis/Fetch/wiki/Listening-for-Download-Events)
 * [Statuses](https://github.com/tonyofrancis/Fetch/wiki/Statuses)
+* [Error Handling](https://github.com/tonyofrancis/Fetch/wiki/Handling-Errors)
