@@ -6,19 +6,19 @@ Marven
 <dependency> 
     <groupId>com.tonyodev.fetch</groupId> 
     <artifactId>fetch</artifactId> 
-    <version>1.0.1</version> 
+    <version>1.0.2</version> 
     <type>pom</type> 
 </dependency>
 ```
 
 Gradle
 ```groovy
-compile 'com.tonyodev.fetch:fetch:1.0.1'
+compile 'com.tonyodev.fetch:fetch:1.0.2'
 ```
 
 Ivy
 ```xml
-<dependency org='com.tonyodev.fetch' name='fetch' rev='1.0.1'> 
+<dependency org='com.tonyodev.fetch' name='fetch' rev='1.0.2'> 
     <artifact name='fetch' ext='pom' /> 
 </dependency>
 ```
